@@ -15,8 +15,8 @@ Instructions
     Version 	Command
     5.05 	               python3 fix_db.py [PS4_IP] --port [PS4_FTP_PORT] --fw 5.05
     6.72 - 9.00 	       python3 fix_db.py [PS4_IP] --port [PS4_FTP_PORT]
-    11.00                python3 fix_db.py [PS4_IP] --port [PS4_FTP_PORT]
-    12.00 - 12.02        python3 fix_db.py [PS4_IP] --port [PS4_FTP_PORT]
+    11.00                  python3 fix_db.py [PS4_IP] --port [PS4_FTP_PORT]
+    12.00 - 12.02          python3 fix_db.py [PS4_IP] --port [PS4_FTP_PORT]
     Wait for the script to finish, then logout of the PS4 user without closing the browser
 
     Log back in and all your games should be there again
